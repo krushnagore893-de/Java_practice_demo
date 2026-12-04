@@ -1,16 +1,15 @@
+
 package emp.com;
 
-public class Employee {
+abstract class Employee {
 
-	String empName ;
-	double salary;
-	
-	Employee(String empName, double salary) {
-		this.empName = empName;
-		this.salary = salary;
-	}
-	
-	double calculateSalary() {
-		return salary;
-	}
+    String empName;
+    double salary;
+
+    Employee(String empName, double salary) {
+        this.empName = empName;
+        this.salary = salary;
+    }
+
+    abstract double calculateSalary();
 }
