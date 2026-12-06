@@ -16,7 +16,7 @@ public class MainShopping_class {
         System.out.println("Enter quantity:");
         int quantity = sc.nextInt();
 
-        System.out.println("Enter discount discount:");
+        System.out.println("Enter discount :");
         int discount = sc.nextInt();
 
      

@@ -23,8 +23,8 @@ public class ATM {
 		
 		if(amount <= 0) { 
 			System.out.println("invalid amount ");
-		} else if(balance > amount) {
-			System.out.println("Infulisent balance");
+		} else if(balance < amount) {
+			System.out.println("Insufficient balance");
 			
 		} else {
 			balance = balance - amount;

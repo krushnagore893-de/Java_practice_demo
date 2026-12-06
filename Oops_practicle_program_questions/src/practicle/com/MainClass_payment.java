@@ -1,4 +1,4 @@
-package Payment.com;
+package practicle.com;
 import java.util.Scanner;
 public class MainClass_payment {
 

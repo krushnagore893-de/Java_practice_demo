@@ -1,4 +1,4 @@
-package Payment.com;
+package practicle.com;
 
 public class CardPayment extends Payment {
 
